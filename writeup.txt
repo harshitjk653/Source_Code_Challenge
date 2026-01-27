@@ -1,0 +1,99 @@
+Step 1: Opening the Website
+
+After opening the challenge website, the page titled “Olympic Legacy” loads. At first glance, there is no visible flag or obvious input field. Instead, the page contains a short historical write-up about Japan hosting the Olympic Games.
+
+The content talks about:
+
+Japan being the first Asian country to host the Olympics
+
+The country’s recovery after destruction
+
+New roads, modern stadiums, and the Shinkansen bullet train
+
+The Tokyo 1964 Olympic Games
+
+Japan rising again like the Rising Sun
+
+Nothing on the page directly looks like a flag, which suggests that the flag is hidden and not meant to be found just by reading the page normally.
+
+Step 2: Understanding the Hint on the Page
+
+At the bottom of the content, there is a sentence that says:
+
+“Not all flags are meant to be seen.”
+
+This line clearly hints that the flag is not visible on the webpage itself. This usually means the next step is to inspect the source code of the website.
+
+Step 3: Viewing the Page Source
+
+Using Right‑click → View Page Source (or pressing F12 and opening Developer Tools), the HTML source code of the page is inspected.
+
+While scrolling through the source code, several HTML comments stand out. These comments are not visible on the webpage but contain important hints.
+
+One of the comments mentions:
+
+Japan being the first Asian country to host the Olympics
+
+Thinking about the city, year, and symbol
+
+That history is hidden in plain sight
+
+This confirms that the flag is made up of historical information already present on the page.
+
+Step 4: Finding More Clues in the Source Code
+
+Further down in the source code, another comment references:
+
+Bullet trains
+
+Color television
+
+Japan showing the future in 1964
+
+This directly matches the story described in the website content and again highlights the importance of the year 1964.
+
+At this point, it becomes clear that the visible content and source code are both pointing to the same historical event.
+
+Step 5: Discovering the Flag Format
+
+Near the bottom of the source code, inside the JavaScript section, a very important comment is found. This comment clearly explains how the flag should be formed. It asks for:
+
+City
+
+Year
+
+Symbol
+
+It also gives instructions to combine them using underscores and provides the flag format:
+
+AKIRA{city_year_symbol}
+
+
+Now the exact structure of the flag is known.
+
+Step 6: Identifying Each Part of the Flag
+
+Using the information from the webpage and source code, each part of the flag can be identified.
+
+City:
+The page clearly mentions the Tokyo 1964 Olympic Games, making Tokyo the correct city.
+
+Year:
+The year 1964 is repeatedly highlighted in both the content and source code comments.
+
+Symbol:
+The phrase “Rising Sun” is used in the content to describe Japan’s resurgence and is also reflected in the challenge title “Rising Sun Protocol”. This confirms RisingSun as the symbol.
+
+Step 7: Constructing the Final Flag
+
+Following the instructions from the source code:
+
+Combine the city, year, and symbol
+
+Use underscores
+
+Follow the given flag format
+
+The final flag becomes:
+
+AKIRA{Tokyo_1964_RisingSun}
