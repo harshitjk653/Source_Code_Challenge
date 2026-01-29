@@ -1,0 +1,13 @@
+.git
+*.pyc
+__pycache__
+venv
+.venv
+env
+.env
+.gemini
+brain
+*.log
+Dockerfile
+docker-compose.yml
+.gitignore
