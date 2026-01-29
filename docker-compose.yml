@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    image: flask-chall-app
+    ports:
+      - "3015:3015"
+    environment:
+      - FLASK_ENV=development
+      - PORT=3015
+    restart: always
